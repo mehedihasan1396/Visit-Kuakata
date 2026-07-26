@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f6fbff;
+    color:#333;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width:100%;
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url("./images/cover.png");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.title{
+    color:white;
+    font-size:5rem;
+    font-weight:800;
+    text-shadow:0 8px 20px rgba(0,0,0,.4);
+    animation:fadeDown .8s ease;
+}
+
+.tagline{
+    margin-top:20px;
+    color:white;
+    font-size:1.3rem;
+    max-width:700px;
+
+    padding:15px 30px;
+
+    backdrop-filter:blur(10px);
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:40px;
+
+    animation:fadeUp 1s ease;
+}
+
+/* ================= SECTION ================= */
+
+.spot-section{
+    width:90%;
+    max-width:1200px;
+    margin:90px auto;
+}
+
+.spot-section h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:60px;
+    color:#0B4F6C;
+    position:relative;
+}
+
+.spot-section h1::after{
+
+    content:"";
+
+    width:140px;
+    height:5px;
+
+    background:#2A9D8F;
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:20px;
+}
+
+/* ================= CARD ================= */
+
+.spots{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:40px;
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    padding:25px;
+
+    margin-bottom:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+    transition:.35s;
+}
+
+.spots:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,.18);
+
+}
+
+/* IMAGE */
+
+.left{
+
+    width:420px;
+
+    height:300px;
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    flex-shrink:0;
+
+}
+
+#card-img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+.spots:hover #card-img{
+
+    transform:scale(1.12);
+
+}
+
+/* RIGHT */
+
+.right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.spot-title {
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #0B4F6C;
+    margin-bottom: 12px;
+    transition: .3s;
+}
+
+.spot-title:hover{
+
+    color:#2A9D8F;
+
+    transform:translateX(8px);
+
+}
+
+.rating {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 18px;
+    background: #FFF4D6;
+    color: #C97A00;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.des{
+
+    color:#555;
+
+    line-height:1.9;
+
+    font-size:1rem;
+
+    text-align:justify;
+
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:14px 30px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:#2A9D8F;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#0B4F6C;
+
+    transform:translateY(-4px);
+
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeDown{
+
+from{
+
+opacity:0;
+
+transform:translateY(-40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.title{
+
+font-size:3rem;
+
+}
+
+.tagline{
+
+font-size:1rem;
+
+}
+
+.spots{
+
+flex-direction:column;
+
+}
+
+.left{
+
+width:100%;
+
+height:260px;
+
+}
+
+.spot-title{
+
+font-size:1.7rem;
+
+}
+
+.des{
+
+text-align:left;
+
+}
+
+}
+
+.footer {
+    background: linear-gradient(135deg, #0B2434, #0B4F6C);
+    color: white;
+    margin-top: 80px;
+    padding: 60px 20px 30px;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #d6e4ea;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+.footer hr {
+    width: 120px;
+    margin: 35px auto;
+    border: none;
+    height: 2px;
+    background: rgba(255,255,255,.25);
+}
+
+.copyright {
+    font-size: .95rem;
+    color: #b8c9d2;
+}
